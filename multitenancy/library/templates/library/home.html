@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <header>
+        <div class="logo">📚 Library</div>
+        <nav>
+            <ul>
+                <li><a href="{% url 'index' %}">Home</a></li>
+                <li><a href="{% url 'list_books' %}">Books</a></li>
+                <li><a href="{% url 'list_authors' %}">Members</a></li>
+                <li><a href="#">Borrowed</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to the Library Management System</h1>
+        <p>Search, borrow, and manage books with ease.</p>
+        <a href="{% url 'list_books' %}" class="btn">Explore Books</a>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <h2>📖 Browse Books</h2>
+            <p>Explore our collection across different categories.</p>
+        </div>
+        <div class="card">
+            <h2>👥 Manage Members</h2>
+            <p>Keep track of registered library members.</p>
+        </div>
+        <div class="card">
+            <h2>📌 Borrowing System</h2>
+            <p>Borrow and return books efficiently.</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Library Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>
